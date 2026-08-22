@@ -1,0 +1,20 @@
+name: Pedido de apoio
+description: Pedir ajuda sobre a aplicação Ricardio sem partilhar informação pessoal ou de saúde.
+title: "[Suporte]: "
+labels: [support]
+body:
+  - type: markdown
+    attributes:
+      value: "Não publiques dados de saúde, dados de Apple Health, palavras-passe ou identificadores pessoais."
+  - type: textarea
+    id: description
+    attributes:
+      label: O que aconteceu?
+      description: Descreve o problema de forma geral.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versão da app e modelo de iPhone
+      placeholder: "Ex.: Ricardio 1.0, iPhone 15"

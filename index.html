@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Suporte e privacidade da aplicação Ricardio." />
+    <title>Ricardio — Suporte e Privacidade</title>
+    <style>
+      :root {
+        --canvas: #080b10;
+        --surface: #11161f;
+        --surface-2: #171e29;
+        --ink: #f4f7fb;
+        --muted: #a6b0be;
+        --lime: #d1f44a;
+        --green: #40e06f;
+        --line: rgba(244, 247, 251, 0.12);
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: radial-gradient(circle at 86% -8%, rgba(209, 244, 74, 0.16), transparent 28rem), var(--canvas);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif;
+        line-height: 1.6;
+      }
+      a { color: var(--lime); }
+      .shell { max-width: 920px; margin: 0 auto; padding: 24px; }
+      header {
+        display: flex; align-items: center; justify-content: space-between; gap: 20px;
+        padding: 14px 0 34px;
+      }
+      .brand { display: flex; align-items: center; gap: 11px; font-weight: 750; letter-spacing: -0.03em; }
+      .mark { width: 26px; height: 26px; border-radius: 9px; background: var(--lime); box-shadow: 0 0 24px rgba(209, 244, 74, .36); }
+      nav { display: flex; gap: 18px; font-size: 14px; }
+      nav a { color: var(--muted); text-decoration: none; }
+      .hero { padding: 44px 0 54px; max-width: 700px; }
+      .eyebrow { color: var(--lime); text-transform: uppercase; letter-spacing: .12em; font-size: 12px; font-weight: 750; }
+      h1 { font-size: clamp(40px, 8vw, 72px); line-height: .98; letter-spacing: -.065em; margin: 14px 0 20px; }
+      h2 { letter-spacing: -.035em; font-size: 28px; margin: 0 0 12px; }
+      h3 { letter-spacing: -.02em; font-size: 18px; margin: 0 0 7px; }
+      p { color: var(--muted); margin: 0 0 16px; }
+      .hero p { font-size: 19px; max-width: 620px; }
+      .notice { border: 1px solid rgba(209, 244, 74, .34); background: rgba(209, 244, 74, .07); padding: 18px 20px; border-radius: 16px; color: var(--ink); }
+      .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 30px 0 64px; }
+      .card { border: 1px solid var(--line); background: linear-gradient(145deg, rgba(23,30,41,.95), rgba(17,22,31,.95)); padding: 21px; border-radius: 20px; }
+      .card p { font-size: 14px; margin-bottom: 0; }
+      section { border-top: 1px solid var(--line); padding: 46px 0; }
+      .two { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
+      ul { padding-left: 20px; color: var(--muted); margin: 12px 0; }
+      li { margin: 8px 0; }
+      .support { background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: 30px; }
+      .button { display: inline-flex; align-items: center; gap: 8px; background: var(--lime); color: #10150c; border-radius: 999px; padding: 12px 17px; font-weight: 750; text-decoration: none; }
+      footer { padding: 26px 0 50px; color: #778292; font-size: 13px; }
+      @media (max-width: 680px) { .grid, .two { grid-template-columns: 1fr; } .hero { padding-top: 28px; } nav { gap: 12px; } }
+    </style>
+  </head>
+  <body>
+    <main class="shell">
+      <header>
+        <div class="brand"><span class="mark" aria-hidden="true"></span><span>Ricardio</span></div>
+        <nav aria-label="Navegação principal"><a href="#suporte">Suporte</a><a href="#privacidade">Privacidade</a></nav>
+      </header>
+
+      <div class="hero">
+        <div class="eyebrow">Centro de ajuda</div>
+        <h1>Ritmo pessoal.<br />Dados no teu iPhone.</h1>
+        <p>O Ricardio ajuda-te a acompanhar sono, movimento, recuperação e desafios pessoais com os dados que escolhes autorizar através de Apple Health.</p>
+        <div class="notice">O Ricardio apresenta tendências e estimativas de bem-estar. Não é um dispositivo médico, não presta diagnóstico e não substitui aconselhamento profissional de saúde.</div>
+      </div>
+
+      <div class="grid" aria-label="Princípios da aplicação">
+        <article class="card"><h3>Sem conta</h3><p>Não crias um perfil remoto para usar a aplicação.</p></article>
+        <article class="card"><h3>Primeiro local</h3><p>Os teus desafios, check-ins e tendências permanecem no dispositivo.</p></article>
+        <article class="card"><h3>Consentimento claro</h3><p>Apple Health é lido apenas após autorização granular da pessoa.</p></article>
+      </div>
+
+      <section id="suporte" class="two">
+        <div>
+          <div class="eyebrow">Suporte</div>
+          <h2>Precisar de ajuda?</h2>
+          <p>Usa o botão abaixo para abrir um pedido de apoio. Inclui a versão da app, o modelo de iPhone e uma descrição do que aconteceu. Não publiques dados de saúde, capturas de Apple Health ou outras informações pessoais no pedido.</p>
+          <a class="button" href="https://github.com/riquid14-ux/ricardio-support/issues/new/choose">Abrir pedido de apoio</a>
+        </div>
+        <div>
+          <h3>Pontos frequentes</h3>
+          <ul>
+            <li>Em <strong>Perfil</strong>, revê as permissões concedidas a Apple Health.</li>
+            <li>Usa <strong>Atualizar Apple Health</strong> depois de registares uma atividade ou um sono.</li>
+            <li>Quando não há dados suficientes, o Ricardio mostra que está a calibrar em vez de apresentar uma conclusão.</li>
+            <li>Podes apagar os dados locais a partir das definições de privacidade da aplicação.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="privacidade">
+        <div class="eyebrow">Privacidade</div>
+        <h2>Política de privacidade</h2>
+        <div class="two">
+          <div>
+            <h3>Dados que a pessoa escolhe usar</h3>
+            <p>Com a autorização da pessoa, o Ricardio pode ler categorias selecionadas de Apple Health, tais como movimento, sono, frequência cardíaca em repouso, HRV, peso e treinos. A pessoa também pode introduzir check-ins e preferências diretamente na app.</p>
+            <h3>Finalidade</h3>
+            <p>Estes dados são usados no dispositivo para mostrar tendências, progresso de desafios e estimativas explicáveis de bem-estar. Não são usados para publicidade, avaliação de crédito, seguro ou decisão automatizada sobre a pessoa.</p>
+          </div>
+          <div>
+            <h3>Onde ficam os dados</h3>
+            <p>O Ricardio não exige conta, não mantém cloud própria, não inclui publicidade e não envia os dados de Apple Health, desafios ou check-ins ao proprietário da app. Os dados e cálculos permanecem no iPhone, salvo se a pessoa os partilhar por iniciativa própria através das ferramentas do sistema.</p>
+            <h3>Controlo e eliminação</h3>
+            <p>A pessoa pode alterar ou revogar permissões em Apple Health e apagar os dados locais nas definições de privacidade da app. Apagar a app remove os dados guardados localmente pelo Ricardio; os dados originais de Apple Health continuam sujeitos às definições de Apple Health.</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h3>Alterações a esta página</h3>
+        <p>Esta página pode ser atualizada quando as funcionalidades ou as exigências de distribuição mudarem. Última atualização: 22 de agosto de 2026.</p>
+      </section>
+
+      <footer>© 2026 Ricardo Duarte · Ricardio · <a href="#privacidade">Privacidade</a> · <a href="#suporte">Suporte</a></footer>
+    </main>
+  </body>
+</html>
